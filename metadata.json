@@ -1,0 +1,6 @@
+{
+  "name": "ZaaBoma Restaurant - Tamale",
+  "description": "Authentic Ghanaian & Northern Cuisine, Charcoal Grills & Warm Hospitality in Tamale, Northern Region, Ghana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
